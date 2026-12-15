@@ -7,10 +7,11 @@
 ## 1. Executive summary
 
 - IFRS 18 replaces IAS 1 (IFRS 18.C8 [2]). It changes presentation, not measurement, so **profit before tax (Rs 1,510m) and profit for the year (Rs 1,060m) are unchanged.**
-- The SECP has notified IFRS 18 for annual periods beginning on or after 1 January 2027 [6]. **Saher's first IFRS 18 year ends on 30 June 2028. FY2027, which is already half over, is the restated comparative.** The first IFRS 18 quarterly report must be filed by 30 October 2027 [16].
+- The SECP has notified IFRS 18 for annual periods beginning on or after 1 January 2027 [6]. **Saher's first IFRS 18 year ends on 30 June 2028. FY2027, already half over, is the restated comparative.** The first IFRS 18 quarterly report must be filed by 30 October 2027 [16].
 - **Operating profit falls from Rs 1,845m to Rs 1,665m**, because Rs 180m of interest and dividend income moves to the investing category.
 - EBITDA built on the new operating profit falls from **Rs 2,145m to Rs 1,965m**, and covenant cover from **5.23x to 4.79x** against a 4.0x minimum. Saher would now breach after a 19.5% fall in operating profit, compared with 30.3% today.
 - Adjusted profit after tax becomes an audited **management-defined performance measure (MPM)**; operating cash flow rises **Rs 220m** from reclassification alone.
+- **Priorities:** open covenant talks with the lender now, adopt IFRS 18-based EBITDA, and capture FY2027 data in IFRS 18 form (Section 7).
 
 ## 2. Why IFRS 18 was issued, when it applies, transition, and its status in Pakistan
 
@@ -19,15 +20,13 @@
 - **The aim.** IFRS 18 completes the IASB's Primary Financial Statements project, to give investors more transparent and comparable performance information [1].
 - **Comparability.** Under IAS 1, each company chose its own income-statement subtotals. In an IASB study of 100 companies, more than 60 reported an operating profit, calculated in at least nine different ways [1]. IFRS 18 imposes defined categories and subtotals.
 - **Transparency.** Company-specific measures are often unexplained and information is often too summarised [1], so IFRS 18 brings MPMs into the audited notes and adds grouping rules (IFRS 18.41–42, 117–125 [2]).
-- **What stays.** Many IAS 1 requirements are carried forward unchanged [1].
 
 ### 2.2 When it applies and how transition works
 
 - **Effective date.** IFRS 18 applies to annual periods beginning on or after 1 January 2027. Earlier application is permitted and must be disclosed (IFRS 18.C1 [2]). It supersedes IAS 1 (IFRS 18.C8 [2]).
 - **Retrospective application** under IAS 8, without the IAS 8.28(f) quantitative disclosures (IFRS 18.C2 [2]).
 - **Annual reconciliation.** For the comparative year, the entity reconciles each profit or loss line item from IAS 1 to IFRS 18 (IFRS 18.C3 [2]). Doing so for the current year is optional (C6 [2]).
-- **First-year interim reports.** In the first year, condensed interim reports use the IFRS 18 headings and subtotals, overriding IAS 34.10 (IFRS 18.C4 [2]). They also reconcile the comparative periods line by line (IFRS 18.C5 [2]).
-- **MPMs in interim reports.** Interim reports must also carry the MPM disclosures (IAS 34.16A(m) [4]).
+- **First-year interim reports.** In the first year, condensed interim reports use the IFRS 18 headings and subtotals, overriding IAS 34.10 (IFRS 18.C4 [2]). They also reconcile comparatives line by line (IFRS 18.C5 [2]) and carry MPM disclosures (IAS 34.16A(m) [4]).
 
 ### 2.3 Status in Pakistan
 
@@ -42,7 +41,7 @@
 - **Comparative year.** **FY2027 (1 July 2026 – 30 June 2027)** is restated, with the C3 line-by-line reconciliation [2].
 - **First IFRS 18 quarter.** The first IFRS 18 interim report covers the quarter ending **30 September 2027**. It is due within 30 days, by **30 October 2027** [16].
 - **Half year.** The 31 December 2027 half-year report is due within 60 days, after a limited-scope review by the auditors (Companies Act s.237(1) [16]).
-- **Why it is urgent.** Saher is already in Q2 FY2027, so the data IFRS 18 needs should be captured now. (FY2026 figures below are illustrative only.)
+- **Urgency.** Saher is already in Q2 FY2027, so IFRS 18 data must be captured now. (FY2026 figures below illustrate only.)
 
 ## 4. The main changes
 
@@ -59,7 +58,7 @@ Income and expenses fall into five categories: operating, investing, financing, 
 
 ### 4.2 Required subtotals
 
-Every statement of profit or loss must show **operating profit or loss**, **profit or loss before financing and income taxes**, and **profit or loss** (IFRS 18.69 [2]). Saher's "Operation Profit" mixes operating and investing income, so it cannot continue under that name.
+Every statement of profit or loss must show **operating profit or loss**, **profit or loss before financing and income taxes**, and **profit or loss** (IFRS 18.69 [2]). Saher's "Operation Profit" mixes operating and investing income, so it must be renamed.
 
 ### 4.3 Management-defined performance measures (MPMs)
 
@@ -87,7 +86,7 @@ Every statement of profit or loss must show **operating profit or loss**, **prof
 
 - **Aggregation.** Items are aggregated by shared characteristics and disaggregated wherever the resulting information is material (IFRS 18.41–42 [2]).
 - **Labels.** "Other" is a last-resort label (IFRS 18.B25–B26 [2]).
-- **Nature and function.** Each expense line uses one characteristic, either nature or function, and both kinds of line may appear in the same statement (IFRS 18.78–79 [2]).
+- **Mixed lines.** Each expense line uses either nature or function; both may appear together (IFRS 18.78–79 [2]).
 - **Presenting by function.** A company that presents by function, as Saher does, keeps a cost of sales line and describes the nature of each function line (IFRS 18.82 [2]).
 - **Expense note.** It must disclose in one note **depreciation, amortisation, employee benefits, IAS 36 impairment losses and reversals, and inventory write-downs**, showing the amount in each line item (IFRS 18.83(a)(i)–(v) [2]).
 
@@ -117,13 +116,14 @@ Every statement of profit or loss must show **operating profit or loss**, **prof
 | Profit on bank deposits and T-bills | — | 140 | Inv |
 | Dividend income | — | 40 | Inv |
 | **Profit before financing and income taxes** | — | **1,920** | |
-| Finance costs, then share of associate (IAS 1 order) | (410), 75 | — | |
+| Finance costs (IAS 1) | (410) | — | |
+| Share of profit of associate (IAS 1 position) | 75 | — | |
 | Interest on borrowings / lease liabilities | — | (350) / (60) | Fin |
 | **Profit before taxation** | **1,510** | **1,510** | |
 | Taxation | (450) | (450) | Tax |
 | **Profit for the year** | **1,060** | **1,060** | |
 
-**Check.** IAS 1: 1,845 − 410 + 75 = 1,510. IFRS 18: 3,600 − 1,350 − 620 + 130 − 50 − 20 − 25 = 1,665. Then 1,665 + 75 + 140 + 40 = 1,920, and 1,920 − 350 − 60 = **1,510**, matching the original profit before tax.
+**Check.** IAS 1: 1,845 − 410 + 75 = 1,510. IFRS 18: 1,665 + 255 = 1,920; 1,920 − 410 = **1,510**, matching the original.
 
 ### 5.2 Classification judgements
 
@@ -160,7 +160,7 @@ Because WPPF is an employee benefit [5], the employee benefits total is 1,200 (i
 | **EBITDA** | **1,965** | **2,145** |
 | An MPM? | No: IFRS 18.118(b) [2] | Yes: IFRS 18.117 [2] |
 
-- **Option A assumes no IAS 36 impairments**, because the brief reports none. Any IAS 36 impairment would also be added back. Inventory write-downs are not IAS 36 impairments, so they are not added back (IFRS 18.118(b) [2]).
+- **Option A assumes no IAS 36 impairments** (the brief reports none); any would be added back. Inventory write-downs are not IAS 36 impairments, so stay deducted (IFRS 18.118(b) [2]).
 - **Option B's MPM note.** The most directly comparable subtotal is the paragraph 118(b) figure of 1,965, not operating profit (IFRS 18.123(c) [2]). The only reconciling item is investment income of 180 (interest 140, dividends 40). At an **illustrative 29% statutory rate** (B141(a) [2]) its tax effect is 52.2, with nil non-controlling interest effect; tax advisers must confirm rates.
 - **Recommendation: Option A.** It needs no MPM note and is comparable across companies. The cost is a headline figure 8.4% lower.
 
@@ -175,6 +175,7 @@ Because WPPF is an employee benefit [5], the employee benefits total is 1,200 (i
 
 - **Base.** Both columns shock IFRS 18 operating profit (1,665), since a trading downturn leaves investment income unchanged. Measured against the legacy 1,845 instead, the legacy figures are 27.4% and 4.33x.
 - **Automatic switch.** If the agreement defines EBITDA from reported operating profit, Option A applies automatically from FY2028.
+- **Denominator.** IFRS 18 has no "finance costs" line, and the financing category can include more than interest, such as FX differences on foreign-currency borrowings (IFRS 18.B66 [2]). For Saher it is interest of 410 today; the agreement should define it.
 - **Covenant wording** may need refining [12]; I have not seen Saher's agreement.
 
 ### 6.3 Investor briefings
